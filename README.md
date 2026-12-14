@@ -4,7 +4,9 @@
 
 ## GitHub Pages
 
-喺倉庫 **Settings → Pages** 選擇 **Deploy from a branch**，然後選 **main** 同 **/docs**。網站首頁係自由混色，配色挑戰喺 `match/`。兩個模式都可以喺右上角選單切換。
+[玩配色挑戰](https://ken941024.github.io/palette-match-studio/match/) · [玩自由混色](https://ken941024.github.io/palette-match-studio/)
+
+網頁原始檔放喺 `main` 分支嘅 `docs/`。GitHub Pages 由 `gh-pages` 分支根目錄發佈。更新遊戲時，將 `docs/` 入面嘅網頁同步到 `gh-pages` 根目錄。
 
 靜態版會將色票簿、個人配色成績同喜好儲存在當前瀏覽器。
 
